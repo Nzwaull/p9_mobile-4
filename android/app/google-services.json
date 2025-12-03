@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105544995542",
+    "project_id": "mobile4-c2225",
+    "storage_bucket": "mobile4-c2225.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105544995542:android:27ade3fe592c8eb2d32f77",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAUAHmXWx_65xz7xNLKC-VdmyL5ZQn9ZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
